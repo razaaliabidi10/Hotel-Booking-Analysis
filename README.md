@@ -4,6 +4,7 @@
 **Author:** Raza Ali | **Domain:** AI/ML | **Date:** 07-DEC-2026
 
 ## Project Objective
+live app: https://hotel-booking-analysis-easzss7h7ysxtqqfgv4tig.streamlit.app/
 Run a complete data-analysis pipeline (loading, understanding, cleaning, EDA, statistics, visualization, insights) on real hotel booking data to find out **what drives booking cancellations and room rates**.
 
 ## Dataset
